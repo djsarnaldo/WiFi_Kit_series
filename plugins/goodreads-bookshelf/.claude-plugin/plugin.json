@@ -1,0 +1,7 @@
+{
+  "name": "goodreads-bookshelf",
+  "version": "1.0.0",
+  "description": "Estante gráfica a partir da exportação do Goodreads: livros lidos numa prateleira, sugestões na de baixo, e o livro abre-se com a sinopse ao clicar.",
+  "author": { "name": "djsarnaldo" },
+  "keywords": ["goodreads", "livros", "recomendações", "estante"]
+}

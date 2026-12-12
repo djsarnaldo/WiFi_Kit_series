@@ -1,0 +1,16 @@
+{
+  "name": "estante-local",
+  "owner": {
+    "name": "djsarnaldo"
+  },
+  "metadata": {
+    "description": "Plugins pessoais: estante de livros a partir do Goodreads."
+  },
+  "plugins": [
+    {
+      "name": "goodreads-bookshelf",
+      "source": "./plugins/goodreads-bookshelf",
+      "description": "Estante de livros (lidos + sugestões) a partir da exportação do Goodreads."
+    }
+  ]
+}

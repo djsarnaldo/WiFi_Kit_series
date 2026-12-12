@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "estante-local": {
+      "source": { "source": "directory", "path": "./" }
+    }
+  },
+  "enabledPlugins": {
+    "goodreads-bookshelf@estante-local": true
+  }
+}
